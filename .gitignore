@@ -1,0 +1,20 @@
+# Büyük veri ve eğitim klasörleri (Yüklenmeyecekler)
+data/
+datasets/
+runs/
+train/
+val/
+test/
+*.mp4
+*.avi
+
+# YOLO model ağırlıkları (Sadece en iyiyi al, diğerlerini bırak)
+*.pt
+!best.pt
+
+# Python ve sistem dosyaları
+__pycache__/
+.venv/
+.env
+*.log
+.vscode/
